@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { MeshShell, MeshErrorBoundary } from "@baditaflorin/mesh-common";
+import { MeshShell, MeshErrorBoundary, initialMeshRoomId } from "@baditaflorin/mesh-common";
 import { TapSymphony } from "./features/tapsymphony/TapSymphony";
 import { ALL_SLOTS, type Slot } from "./features/tapsymphony/drums";
 import { SettingsExtras } from "./features/settings/SettingsExtras";
@@ -11,7 +11,7 @@ const STORAGE = {
 };
 
 export function App() {
-  const [roomId, setRoomId] = useState(() => localStorage.getItem(STORAGE.room) ?? "default");
+  const [roomId, setRoomId] = useState(() => initialMeshRoomId(appConfig));
   const [slot, setSlot] = useState<Slot>(() => {
     const v = localStorage.getItem(STORAGE.slot);
     return ALL_SLOTS.includes(v as Slot) ? (v as Slot) : "kick";

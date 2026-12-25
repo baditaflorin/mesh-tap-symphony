@@ -140,8 +140,8 @@ export function TapSymphony({ roomId, slot, onSlotChange }: Props) {
       <div className="tap-arm">
         <h1>mesh-tap-symphony</h1>
         <p>
-          Open this on a few phones in the same room. Each phone is one drum — tap the screen to
-          play it. Every tap joins a shared 30-second loop that replays on all phones at once, so
+          Tap Invite to bring a few phones into this room. Each phone is one drum — tap the screen
+          to play it. Every tap joins a shared 30-second loop that replays on all phones at once, so
           you jam a beat together.
         </p>
         <p className="tap-meta">This phone plays:</p>
